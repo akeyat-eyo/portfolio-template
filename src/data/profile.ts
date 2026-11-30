@@ -46,31 +46,31 @@ export type Profile = {
 }
 
 export const profile: Profile = {
-  name: 'Your Name',
-  firstName: 'Your Name',
-  handle: '@yourhandle',
-  role: 'PLACEHOLDER - your title',
+  name: 'Akeyat Eyo',
+  firstName: 'Akeyat',
+  handle: '@Akeyateyo1',
+  role: 'Pharmacist|Medical Virtual Assistant',
   avatarSrc: '/avatar.svg',
-  verifiedLabel: 'PLACEHOLDER - what the tick means (e.g. a certification)',
-  email: 'you@example.com',
-  location: 'PLACEHOLDER - your city or timezone',
+  verifiedLabel: 'Pharmacist',
+  email: 'akeyateyo1@gmail.com',
+  location: 'Nigeria',
   // Pick any icon from https://phosphoricons.com and import it above.
   stats: [
-    { value: '0 yrs', label: 'PLACEHOLDER', Icon: Briefcase },
-    { value: '#000', label: 'PLACEHOLDER', Icon: SealCheck },
-    { value: 'GMT+0', label: 'PLACEHOLDER', Icon: Clock },
+    { value: 'Remote', label: 'Work Preference', Icon: Briefcase },
+    { value: 'Admin', label: 'Support Focus', Icon: SealCheck },
+    { value: 'WAT', label: 'Time Zone', Icon: Clock },
   ],
   // The intro types this line, then flies it into the Home headline.
   // Keep it short: two halves, 5-8 words total.
-  displayName: { line1: 'Your headline here.', line2: 'Keep it short.' },
+  displayName: { line1: 'Medical Virtual', line2: 'Assistant' },
   hero: {
-    body: 'PLACEHOLDER - one line on what you do and who you do it for.',
+    body: 'I support healthcare professionals and medical practices with patient communication, appointment scheduling, medical documentation and reliable administrative support.',
     portraitSrc: '/avatar.svg',
-    portraitAlt: 'Portrait placeholder',
+    portraitAlt: 'Portrait of Akeyat Eyo',
   },
   socials: [
-    { label: 'Facebook profile', href: '#', iconPath: '/icons/facebook.svg' },
-    { label: 'LinkedIn profile', href: '#', iconPath: '/icons/linkedin.svg' },
+    { label: 'Faceboo', href: 'https://www.facebook.com/share/1cC6bemLh6/?mibextid=wwXIfr', iconPath: '/icons/facebook.svg' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/eyo-akeyat', iconPath: '/icons/linkedin.svg' },
     { label: 'Discord profile', href: '#', iconPath: '/icons/discord.svg' },
   ],
 }
